@@ -1,0 +1,11 @@
+apontamento de cenas para resolver
+
+bddad:
+- adicionar estado fenologico aos modelos de dominio e relacional
+- adicionar operadores às operações
+
+perguntas ao cliente:
+- (...)
+
+requisitos nao funcionais:
+- o product owner nao é um usuario do sistema

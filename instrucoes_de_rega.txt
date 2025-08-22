@@ -1,0 +1,7 @@
+1:00,09:49
+Setor 21,1,T,mix1,1
+Setor 11,1,T
+Setor 10,1,P
+Setor 22,1,I
+Setor 41,1,T,mix2,2
+Setor 42,1,3
